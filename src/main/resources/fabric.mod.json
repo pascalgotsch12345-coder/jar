@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "anarchyclient",
+  "version": "1.0.0",
+  "name": "Anarchy Client",
+  "environment": "client",
+  "mixins": ["anarchyclient.mixins.json"],
+  "entrypoints": { "client": ["me.anarchy.AnarchyClient"] },
+  "depends": { "minecraft": "1.21.11", "fabricloader": ">=0.18.1", "fabric-api": "*" }
+}
